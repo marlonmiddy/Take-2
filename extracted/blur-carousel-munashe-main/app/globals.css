@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Thekiso Slab";
+  src: local("Groutpix Flow"), local("Rockwell"), local("Zilla Slab"), local("Roboto Slab");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Thekiso Slab", "Rockwell", "Courier Bold", "Bitstream Vera Serif", serif;
+}
+
+html, body {
+  min-height: 100%;
+  margin: 0;
+  background: #000;
+  color: #fff;
+  overscroll-behavior: none;
+  font-family: "Thekiso Slab", "Rockwell", "Courier Bold", "Bitstream Vera Serif", serif;
+}
+
+body:has(.thekiso-carousel) { height: 100%; overflow: hidden; }
+canvas { display: block; }
+.main-font { font-family: "Thekiso Slab", "Rockwell", "Courier Bold", "Bitstream Vera Serif", serif; }
+.page-scroll { min-height: 100vh; overflow-x: hidden; overflow-y: auto; }
+.page-nav { position: fixed; top: 1.5rem; left: 1.5rem; right: 1.5rem; z-index: 30; display: flex; align-items: flex-start; justify-content: space-between; mix-blend-mode: difference; }
+.placeholder-art { background: #141414; position: relative; overflow: hidden; }
+.placeholder-art::after { content: ""; position: absolute; inset: 12%; border: 1px solid rgb(255 255 255 / 12%); }
+@media (min-width: 640px) { .page-nav { top: 2rem; left: 2.5rem; right: 2.5rem; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }

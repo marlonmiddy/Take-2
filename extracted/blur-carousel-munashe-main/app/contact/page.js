@@ -1,0 +1,13 @@
+import Link from "next/link";
+
+export const metadata = { title: "Contact — Thekiso Mokhele", description: "Commission work, brand partnerships, gallery enquiries, and press." };
+
+export default function ContactPage() {
+  return <main className="page-scroll bg-black text-white min-h-screen"><nav className="page-nav"><Link href="/" className="block"><h1 className="main-font text-2xl font-bold leading-none">THEKISO</h1><p className="main-font text-white/50 text-xs mt-1 tracking-widest uppercase">Mokhele — Visual Artist</p></Link><div className="flex gap-6"><Link href="/about" className="main-font text-white/70 hover:text-white text-sm tracking-widest uppercase">About</Link><Link href="/contact" className="main-font text-white text-sm tracking-widest uppercase">Contact</Link></div></nav>
+    <div className="max-w-3xl mx-auto px-6 pt-32 pb-24"><h2 className="main-font text-5xl sm:text-7xl font-bold mb-4">Get in touch.</h2><p className="main-font text-white/60 text-lg mb-16">Commission work, brand partnerships, gallery enquiries, and press.</p><div className="space-y-12">
+      <div><h3 className="main-font text-xs tracking-widest uppercase text-white/40 mb-2">Email</h3><a href="mailto:hello@thekiso.com" className="main-font text-2xl font-bold hover:underline">hello@thekiso.com</a><p className="text-white/30 text-xs mt-2">Replace with confirmed contact email before launch.</p></div>
+      <div><h3 className="main-font text-xs tracking-widest uppercase text-white/40 mb-4">Follow</h3><div className="flex flex-col gap-3">{[{label:"Instagram",href:"https://instagram.com/thekiso"},{label:"Behance",href:"https://behance.net/thekiso"},{label:"Vimeo",href:"https://vimeo.com/thekiso"}].map(({label,href})=><a key={label} href={href} target="_blank" rel="noopener noreferrer" className="main-font text-white/70 hover:text-white text-lg transition-colors">{label} ↗</a>)}</div><p className="text-white/30 text-xs mt-2">Social URLs are placeholders; update them before launch.</p></div>
+      <div><h3 className="main-font text-xs tracking-widest uppercase text-white/40 mb-2">Studio</h3><p className="main-font text-white/70 text-lg">Cape Town, South Africa<br/><span className="text-white/40">Available for commission worldwide</span></p></div>
+      <div className="border border-white/10 p-6"><h3 className="main-font text-xs tracking-widest uppercase text-white/40 mb-3">Gallery</h3><p className="main-font text-white/70">Limited-edition prints available through <span className="text-white font-bold">WORLDART Gallery</span><br/>Long Street, Cape Town</p></div>
+    </div></div></main>;
+}
